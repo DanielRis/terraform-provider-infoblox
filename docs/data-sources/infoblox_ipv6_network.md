@@ -22,6 +22,8 @@ options {
     use_option   = true
   }
 ```
+* `gateway`: the gateway IP defined in network options (routers'). Example: `192.0.17.1`
+
 
 To retrieve information about IPv6 network that match the specified filters, use the `filters` argument and specify the parameters mentioned in the below table. These are the searchable parameters of the corresponding object in Infoblox NIOS WAPI. If you do not specify any parameter, the data source retrieves information about all host records in the NIOS Grid.
 

@@ -23,6 +23,8 @@ options {
   }
 ```
 * `utilization`: The network utilization in percentage. Example: `0`
+* `gateway`: the gateway IP defined in network options (routers'). Example: `192.0.17.1`
+
 
 For usage of filters, add the fields as keys and appropriate values to be passed to the keys like `name`, `view` corresponding to object.
 From the below list of supported arguments for filters,  use only the searchable fields for retriving the matching records.
